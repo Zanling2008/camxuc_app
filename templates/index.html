@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Chăm sóc cảm xúc</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>🌱 Hôm nay bạn đang cảm thấy thế nào?</h1>
+
+<div class="leaves">
+    <div class="leaf" onclick="showEmotion('buon')">Buồn</div>
+    <div class="leaf" onclick="showEmotion('lo_lang')">Lo lắng</div>
+    <div class="leaf" onclick="showEmotion('tuc_gian')">Tức giận</div>
+    <div class="leaf" onclick="showEmotion('so_hai')">Sợ hãi</div>
+    <div class="leaf" onclick="showEmotion('trong_rong')">Trống rỗng</div>
+</div>
+
+<div id="detail"></div>
+
+<div class="chatbox">
+    <h3>💬 Trò chuyện cùng AI</h3>
+    <div id="chat"></div>
+    <input id="msg" placeholder="Bạn muốn chia sẻ điều gì?" />
+    <button onclick="send()">Gửi</button>
+</div>
+
+<footer>
+    Website này không thay thế chuyên gia tâm lý
+</footer>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
